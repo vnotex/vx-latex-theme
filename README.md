@@ -4,8 +4,8 @@ LaTeX-inspired light and dark themes for [VNote](https://github.com/vnotex/vnote
 
 ## Themes Included
 
-- **LaTeX Light** (latex-light): Paper-and-ink light theme with serif body text, a capped measure, weight-led headings, and booktabs-style tables.
-- **LaTeX Dark** (latex-dark): Dark counterpart to LaTeX Light with matching typography and layout.
+- **LaTeX Light** (`latex-light`): Paper-and-ink light theme with serif body text, a capped measure, weight-led headings, and booktabs-style tables.
+- **LaTeX Dark** (`latex-dark`): Dark counterpart to LaTeX Light with matching typography and layout.
 
 ## Installation
 
@@ -14,22 +14,22 @@ LaTeX-inspired light and dark themes for [VNote](https://github.com/vnotex/vnote
 In VNote:
 
 1. Open **Settings → Appearance → Theme**.
-2. Click **Add Theme**.
-3. Select **Remote Repository**, choose **GitHub**, and enter:
-   `
+2. Click **Add**.
+3. Select **Remote**, choose **GitHub**, and enter:
+   ```
    vnotex/vx-latex-theme
-   `
-4. Confirm to download and install both latex-light and latex-dark.
+   ```
+4. Confirm to download and install both `latex-light` and `latex-dark`.
 
-To update later, click **Update Themes** in the Theme settings page.
+To update later, select a theme from this repository and click **Update** in the Theme settings page.
 
 ### Manual Installation
 
-Download or clone this repository and copy the latex-light and latex-dark folders into your VNote configuration 	hemes directory, then restart VNote or refresh themes.
+Download or clone this repository and copy the `latex-light` and `latex-dark` folders into your VNote configuration `themes` directory, then restart VNote or refresh themes.
 
 ## Fonts
 
-No fonts are bundled. The stylesheets prefer **Latin Modern Roman** / **Latin Modern Mono** and fall back through Times / Georgia / serif and Consolas / monospace. Installing [Latin Modern](https://www.gust.org.pl/projects/e-foundry/latin-modern) — and, for Chinese text, Noto Serif CJK or Source Han Serif — gives the intended look.
+No fonts are bundled. The stylesheets prefer **Latin Modern Roman** / **Latin Modern Mono** and fall back through Times / Georgia / `serif` and Consolas / `monospace`. Installing [Latin Modern](https://www.gust.org.pl/projects/e-foundry/latin-modern) — and, for Chinese text, Noto Serif CJK or Source Han Serif — gives the intended look.
 
 ## Attribution & License
 
