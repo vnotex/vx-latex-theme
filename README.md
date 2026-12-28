@@ -2,6 +2,8 @@
 
 LaTeX-inspired light and dark themes for [VNote](https://github.com/vnotex/vnote).
 
+![LaTeX Light Preview](preview.png)
+
 ## Themes Included
 
 - **LaTeX Light** (`latex-light`): Paper-and-ink light theme with serif body text, a capped measure, weight-led headings, and booktabs-style tables.
